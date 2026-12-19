@@ -1,0 +1,259 @@
+{
+  "source": {
+    "filename": "messages.csv",
+    "sha256": "cd5b84c3e47fa3c2d0c206e5ec3c35bca96352556bfcdcd0f2471e4037179846",
+    "bytes": 733027,
+    "encoding": "utf-8-sig",
+    "delimiter": ";",
+    "rows": 2324,
+    "columns": 17,
+    "column_names": [
+      "date",
+      "message_id",
+      "reply_to_msg_id",
+      "channel_name",
+      "channel_id",
+      "sender",
+      "sender_id",
+      "message",
+      "views",
+      "comments",
+      "reactions",
+      "channel_members_count",
+      "channel_url",
+      "reactions_total",
+      "forwarded",
+      "forwards",
+      "topic_title"
+    ],
+    "missing_values": {
+      "date": 0,
+      "message_id": 0,
+      "reply_to_msg_id": 2324,
+      "channel_name": 0,
+      "channel_id": 0,
+      "sender": 2324,
+      "sender_id": 0,
+      "message": 0,
+      "views": 0,
+      "comments": 1925,
+      "reactions": 1913,
+      "channel_members_count": 0,
+      "channel_url": 0,
+      "reactions_total": 0,
+      "forwarded": 0,
+      "forwards": 0,
+      "topic_title": 2324
+    },
+    "duplicate_channel_message_ids": 0,
+    "id_gap_runs": 46,
+    "unobserved_ids_between_min_max": 256,
+    "media_placeholder_rows": 1915,
+    "text_rows": 409,
+    "unique_texts": 394,
+    "channel_members_count_values": [
+      2829
+    ],
+    "export_timestamp": null
+  },
+  "dates": {
+    "source_timezone": "UTC",
+    "analysis_timezone": "Europe/Moscow",
+    "first_utc": "2025-02-13T16:10:00+00:00",
+    "last_utc": "2026-04-06T08:45:31+00:00",
+    "first_moscow": "2025-02-13T19:10:00+03:00",
+    "last_moscow": "2026-04-06T11:45:31+03:00",
+    "calendar_days_inclusive": 418,
+    "days_with_observed_publications": 206,
+    "partial_boundary_months": [
+      "2025-02",
+      "2026-04"
+    ]
+  },
+  "reconstruction": {
+    "method": "Same channel, consecutive message IDs, nonnegative adjacent time gap <= 1 second; text-only groups with multiple texts split into separate records.",
+    "window_seconds": 1,
+    "publication_count": 411,
+    "multiple_component_groups": 316,
+    "single_component_groups": 95,
+    "groups_without_caption": [
+      [
+        619
+      ],
+      [
+        1989,
+        1990,
+        1991,
+        1992
+      ]
+    ],
+    "max_component_count": 10,
+    "component_count_histogram": {
+      "1": 95,
+      "2": 36,
+      "3": 20,
+      "4": 21,
+      "5": 23,
+      "6": 23,
+      "7": 23,
+      "8": 24,
+      "9": 53,
+      "10": 93
+    },
+    "positive_reaction_components_histogram": {
+      "1": 411
+    },
+    "sensitivity": [
+      {
+        "window_seconds": 0,
+        "before_text_split": 541,
+        "after_text_split": 542,
+        "separated_text_message_ids": [
+          [
+            2220,
+            2221
+          ]
+        ],
+        "groups_without_caption": 133
+      },
+      {
+        "window_seconds": 1,
+        "before_text_split": 410,
+        "after_text_split": 411,
+        "separated_text_message_ids": [
+          [
+            2220,
+            2221
+          ]
+        ],
+        "groups_without_caption": 2
+      },
+      {
+        "window_seconds": 2,
+        "before_text_split": 410,
+        "after_text_split": 411,
+        "separated_text_message_ids": [
+          [
+            2220,
+            2221
+          ]
+        ],
+        "groups_without_caption": 2
+      },
+      {
+        "window_seconds": 5,
+        "before_text_split": 410,
+        "after_text_split": 411,
+        "separated_text_message_ids": [
+          [
+            2220,
+            2221
+          ]
+        ],
+        "groups_without_caption": 2
+      }
+    ],
+    "ambiguous_mixed_text_media_groups": 0,
+    "all_source_rows_accounted_for": true,
+    "metric_aggregation": "max per reconstructed publication; comments remain unknown when all component comments are missing"
+  },
+  "checks": {
+    "reaction_dictionary_mismatches": 0,
+    "raw_reactions_sum": 9828,
+    "publication_reactions_sum": 9828,
+    "reaction_sum_preserved": true,
+    "raw_views_sum": 3619424,
+    "publication_max_views_sum": 722938,
+    "raw_to_grouped_views_sum_ratio": 5.006548279382188,
+    "raw_rows_to_publications_ratio": 5.654501216545012,
+    "max_views_median": 1470.0,
+    "reaction_holder_views_median": 1392.0,
+    "max_vs_reaction_holder_median_difference_percent": 5.603448275862077
+  },
+  "metrics": {
+    "views": {
+      "known_count": 411,
+      "missing_count": 0,
+      "mean": 1758.9732360097323,
+      "median": 1470.0,
+      "q25": 859.0,
+      "q75": 2370.0,
+      "min": 361.0,
+      "max": 22681.0,
+      "sum": 722938.0
+    },
+    "reactions_total": {
+      "known_count": 411,
+      "missing_count": 0,
+      "mean": 23.912408759124087,
+      "median": 19.0,
+      "q25": 13.0,
+      "q75": 28.5,
+      "min": 1.0,
+      "max": 191.0,
+      "sum": 9828.0
+    },
+    "forwards": {
+      "known_count": 411,
+      "missing_count": 0,
+      "mean": 11.369829683698297,
+      "median": 6.0,
+      "q25": 2.0,
+      "q75": 13.0,
+      "min": 0.0,
+      "max": 290.0,
+      "sum": 4673.0
+    },
+    "comments": {
+      "known_count": 399,
+      "missing_count": 12,
+      "mean": 0.42105263157894735,
+      "median": 0.0,
+      "q25": 0.0,
+      "q75": 0.0,
+      "min": 0.0,
+      "max": 25.0,
+      "sum": 168.0
+    },
+    "reactions_per_100_views": {
+      "known_count": 411,
+      "missing_count": 0,
+      "mean": 1.5439569926486252,
+      "median": 1.4000000000000001,
+      "q25": 0.9607525765152789,
+      "q75": 2.086140209946815,
+      "min": 0.046641791044776115,
+      "max": 5.452469312018271
+    },
+    "forwards_per_100_views": {
+      "known_count": 411,
+      "missing_count": 0,
+      "mean": 0.533444253376837,
+      "median": 0.3928571428571429,
+      "q25": 0.17793819655521784,
+      "q75": 0.6835686777920411,
+      "min": 0.0,
+      "max": 6.014102032351721
+    },
+    "weighted_reactions_per_100_views": 1.3594526778229945,
+    "comments_known_publications": 399,
+    "comments_missing_publications": 12,
+    "comments_zero_publications": 328,
+    "comments_positive_publications": 71,
+    "zero_comments_percent_among_known": 82.20551378446115,
+    "incoming_forwarded_publications": 8
+  },
+  "limitations": [
+    "No album ID: reconstructed publications are an explicit heuristic, not verified original post objects.",
+    "Views are cumulative counters, not unique reach; summing posts does not deduplicate people.",
+    "The export timestamp and fixed-age metrics are unavailable; months contain posts of different ages.",
+    "The subscriber field is constant; it cannot establish historical subscriber growth.",
+    "Missing comments are not zeros; content and calendar comparisons are observational, not causal.",
+    "Gaps in message IDs and boundary months prevent a claim that the export is complete."
+  ],
+  "software": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  }
+}
